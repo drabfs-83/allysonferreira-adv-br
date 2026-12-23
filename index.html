@@ -38,6 +38,24 @@
   a{color:inherit}
   .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
 
+  /* texto corrido justificado nas duas laterais, como no Word */
+  .hero-lede,
+  .about-grid p,
+  .area p,
+  .intl-lede,
+  .intl-col p,
+  .pauta-grid p,
+  .jud-lede,
+  .news p,
+  .jud-card p,
+  .box .box-sub,
+  .form-note{
+    text-align:justify;
+    text-justify:inter-word;
+    -webkit-hyphens:auto;
+    hyphens:auto;
+  }
+
   /* nav */
   
   @media (prefers-color-scheme: dark){  }
